@@ -1,15 +1,18 @@
 <h1 align="center">Hi 👋, I'm Shaik Tasleem Khan</h1>
-<h3 align="center">Computer Science Engineer | AI/ML Enthusiast | Researcher</h3>
+
+<h3 align="center">
+Computer Science Engineering Student | Software Developer | AI & ML Enthusiast | Research Author
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Tasleemkhan7&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/tasleem-khan-shaik">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
   </a>
-  <a href="YOUR_GITHUB_URL">
+  <a href="https://github.com/Tasleemkhan7">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
   </a>
   <a href="mailto:tasleemkhan.shaik.rjy@gmail.com">
@@ -19,129 +22,147 @@
 
 ---
 
-## 🌟 About Me
+# 👨‍💻 About Me
 
-🎓 B.Tech Computer Science Engineering Student at SRM Institute of Science and Technology
+🎓 B.Tech Computer Science and Engineering student at **SRM Institute of Science and Technology**
 
-📈 CGPA: **9.11 / 10**
+📈 **CGPA:** 9.14 / 10
 
-🤖 Passionate about Artificial Intelligence, Machine Learning and Deep Learning
+💻 Passionate about **Software Development, Artificial Intelligence, and Machine Learning**
 
-☁️ AWS Solutions Architect Associate Certified
+📚 Strong foundation in **Python, C, Data Structures & Algorithms, DBMS, Operating Systems, HTML, CSS, and MySQL**
 
-📚 Currently Learning Cloud Computing and Advanced AI Technologies
+🔬 Published research paper:
+**LesionTrack: Interpretable Longitudinal Lesion Progression Modeling (IC3SIS 2026)**
 
-🔬 Researcher and Author of **LesionTrack: Interpretable Longitudinal Lesion Progression Modeling**
+🌱 Currently learning:
+- Data Structures & Algorithms
+- Software Engineering
+- Cloud Computing
+- Advanced AI Technologies
 
 📍 Chennai, Tamil Nadu, India
 
 ---
 
-## 🚀 Current Focus
+# 🚀 Current Focus
 
-- Deep Learning Research
-- Computer Vision
-- Medical Image Analysis
-- AI/ML Projects
+- Software Development
 - Data Structures & Algorithms
+- Python Programming
+- Machine Learning
+- Computer Vision
 - Placement Preparation
 
 ---
 
-## 💻 Tech Stack
+# 💻 Tech Stack
 
-### Languages
+## Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
 
-### Web Technologies
+---
+
+## Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+
+---
+
+## Web Technologies
 
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
 ![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
 
-### AI / ML
+---
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras)
+## Libraries & Frameworks
+
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 
-### Database & Tools
+---
+
+## Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+
+---
+
+## Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
 ---
 
-## 🔬 Featured Project
+# 🚀 Featured Projects
 
-### 🏥 LesionTrack
-**Interpretable Longitudinal Lesion Progression Modeling**
+## 🏥 LesionTrack
+### Interpretable Longitudinal Lesion Progression Modeling
 
-- Hybrid CNN + Vision Transformer Architecture
-- Temporal Transformer Modeling
-- Progression Risk Classification
-- Lesion Growth Forecasting
-- Grad-CAM Explainability
-- Medical Imaging Research
-
----
-
-## 📂 Other Projects
-
-### 🎯 Face Recognition Attendance System
-
-- Real-Time Face Recognition
-- Attendance Automation
-- OpenCV & Machine Learning
-- Tkinter GUI
-- Pandas Integration
+- Hybrid CNN–Vision Transformer architecture
+- Temporal lesion progression prediction
+- Multi-task disease risk classification
+- Grad-CAM explainability
+- Medical image analysis using deep learning
 
 ---
 
-## 🏆 Achievements
+## 🎯 Face Recognition Attendance System
 
-🏅 Research Paper Accepted at IC3SIS 2026
-
-🏅 AWS Solutions Architect Associate Certified
-
-🏅 SAP Generative AI Developer
-
-🏅 NPTEL Machine Learning Certified
-
-🏅 Eyantra Lab Inhouse Project Completion
+- Real-time facial recognition
+- Automated attendance tracking
+- OpenCV + Tkinter GUI
+- Pandas integration
+- Python-based desktop application
 
 ---
 
-## 📊 GitHub Statistics
+# 🏆 Achievements
+
+🏅 Published research paper at **IC3SIS 2026**
+
+🏅 SAP Generative AI Developer Certification
+
+🏅 NPTEL Machine Learning Certification
+
+🏅 Successfully completed the **e-Yantra In-house Project** by developing a Gesture Controlled Robot using Arduino, MPU6050, and Zigbee
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tasleemkhan7&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tasleemkhan7&layout=compact&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tasleemkhan7&theme=tokyonight" />
 </p>
 
 ---
 
-## 🌐 Connect With Me
+# 📫 Connect With Me
 
-📧 Email: tasleemkhan.shaik.rjy@gmail.com
+📧 **Email:** **tasleemkhan.shaik.rjy@gmail.com**
 
-💼 LinkedIn: YOUR_LINKEDIN_URL
+💼 **LinkedIn:** https://www.linkedin.com/in/tasleem-khan-shaik
 
-💻 GitHub: YOUR_GITHUB_URL
+💻 **GitHub:** https://github.com/Tasleemkhan7
 
 ---
 
-⭐ "Building intelligent solutions for real-world problems through AI and Software Engineering."
+<p align="center">
+⭐ <b>"Building intelligent software solutions through AI, software engineering, and continuous learning."</b>
+</p>
